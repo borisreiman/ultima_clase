@@ -1,5 +1,11 @@
-export default function Pagina2() {
+import Navbar from "../components/Navbar"
+
+export default function Pagina1() {
   return (
-    <h1>Página 2</h1>
+    <>
+      <Navbar/>
+      <h1>Página 2</h1>
+    </>
+    
   )
 }
